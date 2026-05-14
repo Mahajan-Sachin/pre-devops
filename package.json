@@ -1,0 +1,5 @@
+{
+    "scipts":{
+        "test":"node test.js"
+    }
+}
