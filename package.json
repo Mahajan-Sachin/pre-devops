@@ -1,5 +1,5 @@
 {
-    "scipts":{
+    "scripts":{
         "test":"node test.js"
     }
 }
